@@ -1,4 +1,4 @@
-# Stealth-Game
+# Overview
 This Project was following a Udemy Tutorial on the basics of Multiplayer Game Development in Unreal. The game made is a simple stealth game. The systems from this game in the library should be considered very basic, but may form the basis for more advanced systems in the future. 
 
 Systems in the Game:
