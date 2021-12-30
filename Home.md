@@ -5,4 +5,4 @@ This wiki is for storing reusable snippets of C++ Code for Unreal Engine Project
 * [Stealth-Game](https://github.com/e-oneill/Unreal-Code-Library/wiki/Stealth-Game): A basic stealth game with some basic AI systems for spotting a player and incrementing AI guards towards an Alerted State.
 
 # Code Categories
-* AI: Code that drives AI behaviours.
+* [AI](https://github.com/e-oneill/Unreal-Code-Library/wiki/Code-Category:-AI): Code that drives AI behaviours.
