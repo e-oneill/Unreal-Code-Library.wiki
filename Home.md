@@ -7,4 +7,4 @@ This wiki is for storing reusable snippets of C++ Code for Unreal Engine Project
 
 # Code Categories
 * [AI](https://github.com/e-oneill/Unreal-Code-Library/wiki/Code-Category:-AI): Code that drives AI behaviours.
-* [Environmental Props](https://github.com/e-oneill/Unreal-Code-Library/wiki/Code-Category:-Environment-Props)
+* [Environmental Props](https://github.com/e-oneill/Unreal-Code-Library/wiki/Code-Category:-Environment-Props): Code for items that have more complex environmental gameplay interactions.
